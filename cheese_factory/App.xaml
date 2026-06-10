@@ -1,0 +1,118 @@
+<Application x:Class="cheese_factory.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:cheese_factory.ViewModels"
+             xmlns:auth="clr-namespace:cheese_factory.Views.Auth"
+             xmlns:dashboard="clr-namespace:cheese_factory.Views.Dashboard"
+             xmlns:employees="clr-namespace:cheese_factory.Views.Employees"
+             xmlns:farm="clr-namespace:cheese_factory.Views.Farm"
+             xmlns:feeding="clr-namespace:cheese_factory.Views.Feeding"
+             xmlns:veterinary="clr-namespace:cheese_factory.Views.Veterinary"
+             xmlns:milking="clr-namespace:cheese_factory.Views.Milking"
+             xmlns:milkBatches="clr-namespace:cheese_factory.Views.MilkBatches"
+             xmlns:production="clr-namespace:cheese_factory.Views.Production"
+             xmlns:products="clr-namespace:cheese_factory.Views.Products"
+             xmlns:customers="clr-namespace:cheese_factory.Views.Customers"
+             xmlns:orders="clr-namespace:cheese_factory.Views.Orders"
+             xmlns:shipments="clr-namespace:cheese_factory.Views.Shipments"
+             xmlns:reports="clr-namespace:cheese_factory.Views.Reports"
+             xmlns:settings="clr-namespace:cheese_factory.Views.Settings">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/Resources/Styles/WindowStyles.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/Resources/Styles/ButtonStyles.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/Resources/Styles/TextBoxStyles.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/Resources/Styles/DataGridStyles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <DataTemplate DataType="{x:Type vm:LoginViewModel}">
+                <auth:LoginView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:DashboardViewModel}">
+                <dashboard:DashboardView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:PeopleViewModel}">
+                <employees:PeopleView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:PositionsViewModel}">
+                <employees:PositionsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:EmployeesViewModel}">
+                <employees:EmployeesView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:UsersViewModel}">
+                <employees:UsersView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:SectorsViewModel}">
+                <farm:SectorsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:AnimalsViewModel}">
+                <farm:AnimalsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:AnimalMovementsViewModel}">
+                <farm:AnimalMovementsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:FeedsViewModel}">
+                <feeding:FeedsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:RationsViewModel}">
+                <feeding:RationsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:FeedingFactsViewModel}">
+                <feeding:FeedingFactsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:VeterinaryInspectionsViewModel}">
+                <veterinary:VeterinaryInspectionsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:InseminationsViewModel}">
+                <veterinary:InseminationsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:MilkingsViewModel}">
+                <milking:MilkingsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:MilkYieldsViewModel}">
+                <milking:MilkYieldsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:MilkBatchesViewModel}">
+                <milkBatches:MilkBatchesView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:CheeseSortsViewModel}">
+                <production:CheeseSortsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:ProductionBatchesViewModel}">
+                <production:ProductionBatchesView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:MilkBatchCompositionsViewModel}">
+                <production:MilkBatchCompositionsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:FinishedProductsViewModel}">
+                <products:FinishedProductsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:CustomersViewModel}">
+                <customers:CustomersView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:ContractsViewModel}">
+                <customers:ContractsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:OrdersViewModel}">
+                <orders:OrdersView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:OrderItemsViewModel}">
+                <orders:OrderItemsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:OrderAssembliesViewModel}">
+                <orders:OrderAssembliesView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:ShipmentsViewModel}">
+                <shipments:ShipmentsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:ReportsViewModel}">
+                <reports:ReportsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:SettingsViewModel}">
+                <settings:SettingsView />
+            </DataTemplate>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
